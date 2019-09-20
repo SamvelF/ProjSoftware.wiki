@@ -21,3 +21,5 @@ Resultados da reunião de levantamento:
       7- Doação (Associados ou não). Informar os itens doados em um inventário.
       8- Biblioteca, cada livro deve ser identificado. Apenas associados podem pegar. Deve registrar quem pegou.
       9- Restritos (Motivo e tempo / pode ser vazio)
+
+      *As oficinas são variadas e cada uma tem um orientador responsável. As vagas são livres. Os horários variam entre os períodos da manhã e da tarde. Deve ser registrado quantas pessoas participarem.
